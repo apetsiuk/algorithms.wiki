@@ -1,5 +1,5 @@
 - [Heapsort](https://www.geeksforgeeks.org/heap-sort/) (O(nlogn) time, O(1) space)
-- [Merge Sort](https://www.geeksforgeeks.org/merge-sort/),
+- [Merge Sort](https://www.geeksforgeeks.org/merge-sort/)
 - [Insertion Sort](https://www.geeksforgeeks.org/insertion-sort/)
 - [QuickSort](https://www.geeksforgeeks.org/quick-sort/)
 - [Selection Sort](https://www.geeksforgeeks.org/selection-sort/)
@@ -73,7 +73,6 @@ void printArray(int arr[], int N)
 	cout << "\n";
 }
 
-// Driver's code
 int main()
 {
 	int arr[] = { 12, 11, 13, 5, 6, 7 };
@@ -85,11 +84,73 @@ int main()
 	cout << "Sorted array is \n";
 	printArray(arr, N);
 }
-
 ```
+
 Output
 ```
 Sorted array is
 5 6 7 11 12 13
+```
+
+```
+// Python
+# To heapify subtree rooted at index i.
+# n is size of heap
+ 
+ 
+def heapify(arr, N, i):
+    largest = i  # Initialize largest as root
+    l = 2 * i + 1     # left = 2*i + 1
+    r = 2 * i + 2     # right = 2*i + 2
+ 
+    # See if left child of root exists and is
+    # greater than root
+    if l < N and arr[largest] < arr[l]:
+        largest = l
+ 
+    # See if right child of root exists and is
+    # greater than root
+    if r < N and arr[largest] < arr[r]:
+        largest = r
+ 
+    # Change root, if needed
+    if largest != i:
+        arr[i], arr[largest] = arr[largest], arr[i]  # swap
+ 
+        # Heapify the root.
+        heapify(arr, N, largest)
+ 
+# The main function to sort an array of given size
+ 
+ 
+def heapSort(arr):
+    N = len(arr)
+ 
+    # Build a maxheap.
+    for i in range(N//2 - 1, -1, -1):
+        heapify(arr, N, i)
+ 
+    # One by one extract elements
+    for i in range(N-1, 0, -1):
+        arr[i], arr[0] = arr[0], arr[i]  # swap
+        heapify(arr, i, 0)
+ 
+ 
+if __name__ == '__main__':
+    arr = [12, 11, 13, 5, 6, 7]
+ 
+    # Function call
+    heapSort(arr)
+    N = len(arr)
+ 
+    print("Sorted array is")
+    for i in range(N):
+        print("%d" % arr[i], end=" ")
+```
+
+Output
+```
+Sorted array is
+5 6 7 11 12 13 
 ```
 
