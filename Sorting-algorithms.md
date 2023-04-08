@@ -1,0 +1,3 @@
+- [Heapsort](https://www.geeksforgeeks.org/heap-sort/)
+- Merge sort
+- Insertion sort
