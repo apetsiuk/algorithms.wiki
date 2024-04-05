@@ -12,3 +12,4 @@
 - https://www.youtube.com/watch?v=HDUzBEG1GlA
 - https://www.youtube.com/watch?v=55lCjM6k6gY
 - (!) https://www.youtube.com/watch?v=ukFNELi_U88
+- (!) https://www.askpython.com/python/examples/adjacency-matrix-python
