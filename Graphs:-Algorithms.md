@@ -11,3 +11,11 @@
 3. Union-Find
 4. Topological Sort
 5. Dijkstra
+
+## Topological Sort
+
+- https://favtutor.com/blogs/topological-sort-python
+- https://www.youtube.com/watch?v=6kTZYvNNyps
+- https://www.youtube.com/watch?v=Akt3glAwyfY&list=PLot-Xpze53ldBT_7QA8NVot219jFNr_GI&index=4
+
+
