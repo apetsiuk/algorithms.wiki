@@ -1,5 +1,6 @@
 - https://favtutor.com/blogs/depth-first-search-python
 - https://favtutor.com/blogs/breadth-first-search-python
+- https://www.educative.io/answers/how-to-implement-depth-first-search-in-python
 
 ### Depth First Search
 
