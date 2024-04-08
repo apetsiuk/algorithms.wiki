@@ -18,4 +18,8 @@
 - https://www.youtube.com/watch?v=6kTZYvNNyps
 - https://www.youtube.com/watch?v=Akt3glAwyfY&list=PLot-Xpze53ldBT_7QA8NVot219jFNr_GI&index=4
 
+## Dijkstra
+
+- https://builtin.com/software-engineering-perspectives/dijkstras-algorithm
+
 
